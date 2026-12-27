@@ -1,0 +1,10 @@
+{
+    "name": "flarepayments/sdk",
+    "description": "SDK Flare Payments para PHP",
+    "type": "library",
+    "license": "MIT",
+    "authors": [{ "name": "Flare Payments", "email": "developers@flarepayments.com" }],
+    "homepage": "https://docs.flarepayments.com",
+    "require": { "php": ">=8.2", "ext-curl": "*", "ext-json": "*" },
+    "autoload": { "psr-4": { "FlarePayments\\": "src/" } }
+}
